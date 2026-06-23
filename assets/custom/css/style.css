@@ -1,0 +1,150 @@
+.badge-draft{
+    background-color:#ffc107;
+    color:#212529;
+}
+
+.badge-published{
+    background-color:#28a745;
+    color:#fff;
+}
+
+.card-header .btn{
+    margin-left:8px;
+}
+
+.login-page{
+    align-items:center;
+    background:#343a40;
+}
+
+.flash-container{
+    margin-bottom:1rem;
+}
+
+/* =========================
+   SIDEBAR MODERN
+========================= */
+
+/* ===== SIDEBAR MODERN ===== */
+
+.main-sidebar.custom-sidebar{
+    background: linear-gradient(180deg,#1e40af,#2563eb) !important;
+}
+
+.main-sidebar.custom-sidebar .brand-link{
+    border-bottom:1px solid rgba(255,255,255,.15);
+    text-align:center;
+    padding:20px 10px;
+}
+
+.main-sidebar.custom-sidebar .brand-text{
+    color:#fff !important;
+    font-size:22px;
+    font-weight:700;
+}
+
+.logo-circle{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto 10px;
+}
+
+.logo-circle i{
+    font-size:28px;
+    color:#2563eb;
+}
+
+.custom-sidebar .nav-sidebar .nav-link{
+    color:#fff !important;
+    margin:5px 10px;
+    border-radius:12px;
+    transition:all .3s ease;
+}
+
+.custom-sidebar .nav-sidebar .nav-link:hover{
+    background:rgba(255,255,255,.15) !important;
+    transform:translateX(5px);
+}
+
+.custom-sidebar .nav-sidebar .nav-link.active{
+    background:#fff !important;
+    color:#2563eb !important;
+    font-weight:600;
+}
+
+.custom-sidebar .nav-sidebar .nav-link.active i{
+    color:#2563eb !important;
+}
+
+.custom-sidebar .nav-sidebar .nav-icon{
+    color:inherit !important;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.welcome-box{
+    background:linear-gradient(135deg,#4f46e5,#2563eb);
+    color:#fff;
+    padding:25px;
+    border-radius:20px;
+    margin-bottom:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.stat-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    color:#fff;
+    transition:.4s;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.stat-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+.stat-card .card-body{
+    position:relative;
+}
+
+.stat-card i{
+    position:absolute;
+    right:20px;
+    top:20px;
+    opacity:.25;
+}
+
+.card{
+    border-radius:15px;
+    border:none;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+
+.table thead{
+    background:#343a40;
+    color:#fff;
+}
+
+.content-wrapper{
+    background:#f4f6f9;
+}
+
+/* Scrollbar Sidebar */
+
+.sidebar::-webkit-scrollbar{
+    width:6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb{
+    background:rgba(255,255,255,.3);
+    border-radius:10px;
+}
